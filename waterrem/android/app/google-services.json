@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "107660369936",
+    "project_id": "waterreminder-f3348",
+    "storage_bucket": "waterreminder-f3348.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107660369936:android:e5b3ed1761d21e281f6a95",
+        "android_client_info": {
+          "package_name": "com.example.waterrem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACk5nb9WMN7_7zvYCA723r-7xwO6U69nY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
